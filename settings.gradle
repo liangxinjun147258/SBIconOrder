@@ -1,0 +1,2 @@
+rootProject.name = "SBIconOrder"
+include ':app'
